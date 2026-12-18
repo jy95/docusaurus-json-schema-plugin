@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunktestsite)?globalThis.webpackChunktestsite:globalThis.webpackChunktestsite=[]).push([[1749,4130],{14130(s){s.exports=JSON.parse('{"properties":{"country":{"const":"United States of America"}}}')}}]);
